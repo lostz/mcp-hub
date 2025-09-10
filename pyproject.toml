@@ -1,0 +1,11 @@
+[project]
+name = "mcp-hub"
+version = "0.1.0"
+description = "自定义 MCP 服务的集线中心，用于收集、组织并提供我常用的功能模块。"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.11.3",
+    "tushare>=1.4.24",
+    "uvicorn[standard]>=0.35.0",
+]
